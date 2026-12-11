@@ -1,7 +1,6 @@
 # AutoAxis (Chennai) — Incident & Complaint Root-Cause Summariser
 
-> **AI and Prompt Engineering | Case Study No. 133 (Variant C)**  
-> **ITM Skills University — B.Tech CSE (2025–29), Semester II**
+> **AI and Prompt Engineering | Case Study No. 133 **
 
 An automated **4-stage prompt-chain web application** designed for **AutoAxis Chennai** (5 assembly lines, ~600 defect notes/month). It transforms unstructured shop-floor defect and incident notes into standardized root-cause extractions, outputs **grouped causes as strict JSON**, verifies counts via a **deterministic Line × Cause Pivot Table**, and drafts supervisor-ready safety reports under a mandatory **Human-in-the-Loop** gate.
 
